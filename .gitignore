@@ -1,0 +1,6 @@
+.gocache/
+.gomodcache/
+.gotelemetry/
+driftlens
+driftlens.exe
+*.go.[0-9]*
